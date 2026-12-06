@@ -67,13 +67,13 @@ Project Workflow
 9. Apply K-Means and Agglomerative Clustering.
 10. Visualize and analyze customer clusters.
 
-Project Structure
-
+project structure 
 SmartCart-Customer-Segmentation/
 │
-├── smartcard.ipynb
-├── smartcart_customers.xls
+├── SmartCart_Customer_Segmentation.ipynb
+├── smartcart_customers.csv
 └── README.md
+
 
 How to Run the Project
 
